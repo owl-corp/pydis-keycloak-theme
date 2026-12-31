@@ -1,0 +1,285 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html[data-owl-style] body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--owl-backdrop), var(--owl-ground);
+    color: var(--owl-text);
+    font: 15px/1.55 var(--owl-font);
+}
+
+.owl-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.owl-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 24px;
+    background: var(--owl-panel);
+    border-bottom: 2px solid var(--owl-line);
+}
+.owl-banner b {
+    display: block;
+    color: var(--owl-heading);
+    font: 700 20px var(--owl-display);
+}
+.owl-banner span {
+    color: var(--owl-dim);
+    font-size: 12px;
+}
+.owl-banner .owl-mark {
+    width: 40px;
+    height: 48px;
+    background: var(--owl-heading);
+    mask: url("../owlcorp/owl.svg") center / contain no-repeat;
+}
+
+.owl-main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px 64px;
+}
+
+.owl-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    padding: 12px 24px 56px;
+    color: var(--owl-dim);
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.kcLoginClass {
+    width: min(460px, 100%);
+}
+/* The banner shows the realm name, so hide the second copy. */
+.kcHeaderClass {
+    display: none;
+}
+
+.kcFormCardClass {
+    background: var(--owl-panel);
+    border: 2px solid var(--owl-line);
+    padding: 24px;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 16px;
+    color: var(--owl-heading);
+    font-family: var(--owl-display);
+    line-height: 1.15;
+}
+h1 {
+    font-size: 28px;
+}
+h3 {
+    font-size: 18px;
+}
+a {
+    color: var(--owl-link);
+    text-underline-offset: 3px;
+}
+
+.kcFormGroupClass,
+.form-group {
+    margin-bottom: 16px;
+}
+.kcLabelClass {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"]),
+select,
+textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 2px solid var(--owl-line);
+    background: var(--owl-field);
+    color: var(--owl-text);
+    font: inherit;
+}
+
+.kcInputGroup {
+    display: flex;
+}
+.kcFormPasswordVisibilityButtonClass {
+    min-width: 64px;
+    border: 2px solid var(--owl-line);
+    border-left: 0;
+    background: var(--owl-panel);
+    color: var(--owl-text);
+    font: inherit;
+    cursor: pointer;
+}
+/* The default icon font is not loaded, so show a word on the button. */
+.kcFormPasswordVisibilityButtonClass[aria-controls] i::before {
+    content: "Show";
+    font-style: normal;
+}
+.kcFormPasswordVisibilityButtonClass[aria-label^="Hide"] i::before {
+    content: "Hide";
+}
+
+input[type="submit"],
+input[type="button"],
+button[type="submit"],
+.kcButtonClass {
+    display: inline-block;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 2px solid var(--owl-line);
+    background: var(--owl-panel);
+    color: var(--owl-text);
+    font: 700 15px var(--owl-font);
+    text-align: center;
+    cursor: pointer;
+}
+.kcButtonBlockClass {
+    width: 100%;
+}
+.kcButtonClass.kcButtonPrimaryClass {
+    background: var(--owl-accent);
+    color: var(--owl-on-accent);
+}
+
+.kcFormButtonsWrapperClass,
+#kc-form-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.kcFormButtonsWrapperClass > *,
+#kc-form-buttons > * {
+    flex: 1;
+}
+
+.kcFormSettingClass,
+.kcFormOptionsClass {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--owl-accent);
+    outline-offset: 2px;
+}
+
+.kcInputErrorMessageClass {
+    display: block;
+    margin-top: 4px;
+    color: var(--owl-error);
+}
+.kcAlertClass {
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    border: 2px solid currentColor;
+}
+.kcAlertClass.pf-m-danger {
+    color: var(--owl-error);
+}
+.pf-c-alert__icon {
+    display: none;
+}
+
+#kc-oauth ul {
+    padding: 0;
+    list-style: none;
+}
+#kc-oauth li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--owl-line);
+}
+
+#kc-locale ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+}
+#kc-current-locale-link {
+    display: none;
+}
+
+#kc-username {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kcResetFlowIcon::before {
+    content: "↺";
+    font-style: normal;
+}
+.kc-tooltip-text {
+    position: absolute;
+    clip-path: inset(50%);
+}
+
+html[data-owl-style="mission"] .owl-banner {
+    border-bottom: 8px solid var(--owl-accent);
+}
+html[data-owl-style="mission"] .kcFormCardClass {
+    box-shadow: 4px 4px 0 var(--owl-line);
+}
+html[data-owl-style="mission"] .kcButtonPrimaryClass {
+    box-shadow: 3px 3px 0 var(--owl-line);
+}
+
+html[data-owl-style="console"] h1::before {
+    content: "> " / "";
+}
+html[data-owl-style="console"] h1 {
+    font-size: 40px;
+    font-weight: 400;
+    text-shadow: 0 0 0.6rem rgb(125 255 175 / 35%);
+}
+html[data-owl-style="console"] body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(transparent 0 2px, rgb(0 0 0 / 16%) 2px 3px);
+}
+
+html[data-owl-style="homepage"] .kcFormCardClass {
+    border: 3px outset #e8e8e8;
+}
+html[data-owl-style="homepage"]
+    :is(
+        input[type="submit"],
+        input[type="button"],
+        button[type="submit"],
+        .kcButtonClass
+    ) {
+    border: 3px outset #f0f0f0;
+    background: #c0c0c0;
+    color: #000;
+}
+html[data-owl-style="homepage"] :is(input[type="text"], input[type="password"]) {
+    border: 3px inset #e8e8e8;
+}
+
+/* The footer sits on a dark backdrop in this style. */
+html[data-owl-style="homepage"] .owl-footer {
+    color: #ccf;
+}

@@ -16,6 +16,14 @@ if (import.meta.env.DEV) {
 }
 */
 
+// The account console files come from an extension, so add the Owl Corp styles here.
+if (
+    window.kcContext?.themeType === "account" &&
+    window.kcContext.themeName === "owlcorp-theme"
+) {
+    import("./owlcorp/account");
+}
+
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
         {!window.kcContext ? (

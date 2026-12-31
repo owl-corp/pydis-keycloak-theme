@@ -1,0 +1,71 @@
+/* The doubled attribute selector has priority over the PatternFly light and dark themes. */
+html[data-owl-style][data-owl-style] {
+    --pf-v5-global--FontFamily--text: var(--owl-font);
+    --pf-v5-global--FontFamily--heading: var(--owl-display);
+    --pf-v5-global--BackgroundColor--100: var(--owl-panel);
+    --pf-v5-global--BackgroundColor--200: var(--owl-ground);
+    --pf-v5-global--BackgroundColor--light-100: var(--owl-panel);
+    --pf-v5-global--BackgroundColor--light-300: var(--owl-ground);
+    --pf-v5-global--BackgroundColor--dark-100: var(--owl-panel);
+    --pf-v5-global--BackgroundColor--dark-200: var(--owl-ground);
+    --pf-v5-global--BackgroundColor--dark-300: var(--owl-panel);
+    --pf-v5-global--Color--100: var(--owl-text);
+    --pf-v5-global--Color--200: var(--owl-dim);
+    --pf-v5-global--BorderColor--100: var(--owl-line);
+    --pf-v5-global--primary-color--100: var(--owl-accent);
+    --pf-v5-global--primary-color--200: var(--owl-accent);
+    --pf-v5-global--active-color--100: var(--owl-accent);
+    --pf-v5-global--link--Color: var(--owl-link);
+    --pf-v5-global--link--Color--hover: var(--owl-link);
+    --pf-v5-global--BorderRadius--sm: 0;
+}
+
+html[data-owl-style] :is(.pf-v5-c-page, .pf-v5-c-page__main-section) {
+    background: var(--owl-backdrop), var(--owl-ground);
+    color: var(--owl-text);
+}
+
+html[data-owl-style] :is(.pf-v5-c-masthead, .pf-v5-c-page__sidebar) {
+    background: var(--owl-panel);
+    border-color: var(--owl-line);
+    color: var(--owl-text);
+}
+
+html[data-owl-style] .pf-v5-c-masthead :is(.pf-v5-c-menu-toggle, .pf-v5-c-button) {
+    color: var(--owl-text);
+}
+
+html[data-owl-style] .pf-v5-c-nav__link {
+    color: var(--owl-text);
+}
+
+html[data-owl-style] .pf-v5-c-nav__link.pf-m-current {
+    background: var(--owl-accent);
+    color: var(--owl-on-accent);
+}
+
+html[data-owl-style] .pf-v5-c-form-control {
+    --pf-v5-c-form-control--BackgroundColor: var(--owl-field);
+    --pf-v5-c-form-control--Color: var(--owl-text);
+}
+
+html[data-owl-style] .pf-v5-c-button.pf-m-primary {
+    color: var(--owl-on-accent);
+}
+
+/* The page main section holds the text that sits on the backdrop. */
+html[data-owl-style="homepage"] .pf-v5-c-page__main-section {
+    background: var(--owl-panel);
+}
+
+/* Replace the Keycloak logo with the owl. */
+html[data-owl-style] .pf-v5-c-masthead__brand {
+    background: var(--owl-heading);
+    width: 3rem;
+    height: 3.6rem;
+    mask: url("./owl.svg") center / contain no-repeat;
+}
+
+html[data-owl-style] .pf-v5-c-masthead__brand img {
+    visibility: hidden;
+}

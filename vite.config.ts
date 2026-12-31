@@ -7,6 +7,7 @@ export default defineConfig({
     plugins: [
         react(),
         keycloakify({
+            themeName: ["pydis-theme", "owlcorp-theme"],
             accountThemeImplementation: "Single-Page"
         })
     ]

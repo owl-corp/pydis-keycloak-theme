@@ -1,0 +1,108 @@
+@font-face {
+    font-family: "Owl Plex";
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Owl Plex";
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-mono-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Owl Plex Ext";
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Owl Plex Ext";
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/ibm-plex-mono-latin-ext-700-normal.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Owl VT323";
+    font-display: swap;
+    src: url("./fonts/vt323-latin-400-normal.woff2") format("woff2");
+}
+
+html[data-owl-style="mission"] {
+    color-scheme: light;
+    --owl-ground: #f1eee5;
+    --owl-backdrop: radial-gradient(circle, rgb(20 19 15 / 9%) 1px, transparent 1.2px) 0
+        0 / 22px 22px;
+    --owl-panel: #fbfaf6;
+    --owl-field: #fff;
+    --owl-text: #14130f;
+    --owl-dim: #5f5b52;
+    --owl-line: #14130f;
+    --owl-link: #14130f;
+    --owl-heading: #14130f;
+    --owl-accent: #da291c;
+    --owl-on-accent: #fff;
+    --owl-error: #a81e14;
+    --owl-font: "Owl Plex", "Owl Plex Ext", ui-monospace, monospace;
+    --owl-display: var(--owl-font);
+}
+
+html[data-owl-style="console"] {
+    color-scheme: dark;
+    --owl-ground: #06110c;
+    --owl-backdrop: radial-gradient(ellipse at 50% 0, #0d2418 0, transparent 65%);
+    --owl-panel: #0a1912;
+    --owl-field: #06110c;
+    --owl-text: #c4ecd1;
+    --owl-dim: #7ba58c;
+    --owl-line: #24503a;
+    --owl-link: #7dffaf;
+    --owl-heading: #7dffaf;
+    --owl-accent: #7dffaf;
+    --owl-on-accent: #06110c;
+    --owl-error: #ff8577;
+    --owl-font: "Owl Plex", "Owl Plex Ext", ui-monospace, monospace;
+    --owl-display: "Owl VT323", ui-monospace, monospace;
+}
+
+html[data-owl-style="homepage"] {
+    color-scheme: light;
+    --owl-ground: #003;
+    --owl-backdrop:
+        radial-gradient(#fff 1px, transparent 1.4px) 0 0 / 47px 53px,
+        radial-gradient(#99c 1px, transparent 1.4px) 23px 31px / 71px 67px;
+    --owl-panel: #c0c0c0;
+    --owl-field: #fff;
+    --owl-text: #000;
+    --owl-dim: #333;
+    --owl-line: #808080;
+    --owl-link: #00c;
+    --owl-heading: #000080;
+    --owl-accent: #000080;
+    --owl-on-accent: #fff;
+    --owl-error: #900;
+    --owl-font: "Times New Roman", Tinos, serif;
+    --owl-display: "Comic Sans MS", "Comic Neue", cursive;
+}
+
+#owl-style-picker {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border: 2px solid var(--owl-line);
+    background: var(--owl-panel);
+    color: var(--owl-text);
+    font: 13px var(--owl-font);
+}
+
+#owl-style-picker select {
+    border: 1px solid var(--owl-line);
+    background: var(--owl-field);
+    color: var(--owl-text);
+    font: inherit;
+}

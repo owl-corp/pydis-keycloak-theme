@@ -57,3 +57,12 @@ To release a new version **just update the `package.json` version and push**.
 
 To enable the workflow go to your fork of this repository on GitHub then navigate to:
 `Settings` > `Actions` > `Workflow permissions`, select `Read and write permissions`.
+
+# Themes in this repository
+
+The build puts two themes in one JAR file:
+
+- `pydis-theme`: the Python Discord theme.
+- `owlcorp-theme`: the Owl Corp theme, with a style selector (Mission Control, Console or Homepage).
+
+Select the sign-in theme for each client in the client settings. Select the account console theme in the realm settings.
